@@ -10,7 +10,7 @@ https://aws.amazon.com/bedrock/
     * building
       * generative AI applications
       * generative AI agents
-    * + knowledge bases,
+    * \+ knowledge bases,
       * connect applications -- to -- your latest data
   * 👀connects you -- to --👀 
     * leading foundation models (FMs),
